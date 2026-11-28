@@ -1,6 +1,6 @@
 # Organization plan — pixel-perfect
 
-Stack pages: [node-typescript](https://github.com/hackerpug-ai/brain/docs/clean-code/stacks/node-typescript.md), react. Written by clean-code-plan initialization (--go): synthesized from whole-codebase surveys (2026-11-03) and the repo's stated rules; nobody confirmed it.
+Stack pages: [node-typescript](https://github.com/hackerpug-ai/home-one/blob/main/lib/brain/docs/clean-code/stacks/node-typescript.md), react. Written by clean-code-plan initialization (--go): synthesized from whole-codebase surveys (2026-11-03) and the repo's stated rules; nobody confirmed it.
 
 ## Architecture in one paragraph
 
